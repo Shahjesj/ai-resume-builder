@@ -1,0 +1,16 @@
+Python Backend Developer — Remote
+
+We are looking for a Python Backend Developer to build and maintain REST APIs for our SaaS platform.
+
+Requirements:
+- Strong Python skills, with FastAPI or Django experience
+- PostgreSQL and SQL database design
+- REST API design and testing with pytest
+- Docker and AWS deployment experience
+- Git version control and CI/CD
+- Experience with Pandas or data processing is a plus
+- Good communication and ability to work in a remote team
+
+Nice to have: JavaScript, React, machine learning, LLM / Gemini API experience.
+
+You will build APIs used by thousands of users, improve performance, and ship features every week.

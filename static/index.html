@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Resume Builder &amp; ATS Checker</title>
+<link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header><div class="wrap"><h1>📄 AI Resume Builder <span>&amp; ATS Checker</span></h1>
+<p>Upload a resume, check its ATS score, match it to a job, and build a clean one — free, no sign-up.</p></div></header>
+<main class="wrap">
+<nav class="tabs">
+<button data-tab="ats" class="active">ATS Check</button>
+<button data-tab="match">Job Match</button>
+<button data-tab="rewrite">Rewrite Bullets</button>
+<button data-tab="build">Build Resume</button>
+</nav>
+
+<section id="tab-ats" class="tab active">
+<div class="grid">
+<div class="card"><h2>1 · Your resume</h2>
+<input type="file" id="resumeFile" accept=".pdf,.docx,.txt">
+<textarea id="resumeText" rows="12" placeholder="…or paste your resume text here"></textarea>
+<button class="primary" onclick="checkATS()">Check ATS Score →</button></div>
+<div class="card"><h2>ATS Score</h2><div id="atsOut"><p class="muted">Your score, breakdown and fixes will appear here.</p></div></div>
+</div></section>
+
+<section id="tab-match" class="tab">
+<div class="grid">
+<div class="card"><h2>Resume text</h2><textarea id="mResume" rows="10" placeholder="Paste resume text"></textarea></div>
+<div class="card"><h2>Job description</h2><textarea id="mJob" rows="10" placeholder="Paste the job description"></textarea>
+<button class="primary" onclick="matchJob()">Match →</button><div id="matchOut"></div></div>
+</div></section>
+
+<section id="tab-rewrite" class="tab">
+<div class="card"><h2>Rewrite bullets</h2><p class="muted">One bullet per line. Rule-based by default; Gemini if GEMINI_API_KEY is set.</p>
+<textarea id="bullets" rows="8" placeholder="Worked on the website&#10;Responsible for customer support"></textarea>
+<button class="primary" onclick="rewriteBullets()">Rewrite →</button><div id="rewriteOut"></div></div></section>
+
+<section id="tab-build" class="tab">
+<div class="card"><h2>Build a resume</h2><p class="muted">Fill the form, download a professional PDF.</p>
+<div class="form">
+<input id="bName" placeholder="Full name"><input id="bEmail" placeholder="Email">
+<input id="bPhone" placeholder="Phone"><input id="bLinks" placeholder="GitHub / LinkedIn">
+<textarea id="bSummary" rows="3" placeholder="Summary — 2 lines about you"></textarea>
+<textarea id="bExp" rows="5" placeholder="Experience — one per line: Role | Company | Dates | bullet; bullet"></textarea>
+<textarea id="bEdu" rows="3" placeholder="Education — one per line: Degree | School | Dates"></textarea>
+<input id="bSkills" placeholder="Skills — comma separated">
+<textarea id="bProj" rows="3" placeholder="Projects — one per line: Name | Description"></textarea>
+<button class="primary" onclick="buildResume()">Download PDF →</button>
+</div></div></section>
+</main>
+<footer class="wrap muted">Runs locally. No data leaves your computer unless you set GEMINI_API_KEY for AI rewrites.</footer>
+<script src="/static/app.js"></script>
+</body></html>

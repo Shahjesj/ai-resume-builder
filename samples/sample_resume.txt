@@ -1,0 +1,30 @@
+Shakhar Deb
+shakhardeb2@gmail.com | +91 8256989931 | https://github.com/Shahjesj | https://clingohub.com
+
+SUMMARY
+Python backend developer and founder of ClingoHub, a 30+ tool web platform. MCA student at IGNOU. I build FastAPI services, data tools and on-device AI apps with Python, Django, Flask, PostgreSQL and Docker.
+
+SKILLS
+Python, Django, Flask, FastAPI, SQL, PostgreSQL, MySQL, JavaScript, HTML, CSS, Pandas, NumPy, OpenCV, Docker, AWS, Git, REST API, Gemini API
+
+EXPERIENCE
+Founder-Developer — ClingoHub, 2024–Present
+• Built a 30+ tool web platform with Python and JavaScript serving thousands of users
+• Developed Kokoro text-to-speech and Whisper auto-caption tools that run fully on-device
+• Improved page load time by 40% by optimising assets and caching
+• Led product decisions and shipped 70+ pages in 12 months
+
+Python Developer — Freelance, 2023–2024
+• Built REST APIs with FastAPI and Django for 5 clients
+• Automated data collection with Python scripts, saving clients 10 hours per week
+• Designed PostgreSQL schemas and reduced query time by 35%
+
+EDUCATION
+MCA — IGNOU, 2025–2027 (pursuing)
+BCA — JCRE Global College, 2021–2024, 1st Division
+
+PROJECTS
+• ClingoVoice — free offline desktop text-to-speech app (Kokoro-82M, CustomTkinter)
+• Local Voice Studio — offline ElevenLabs alternative: TTS, transcription, audiobook, dubbing
+• AI Job-Match API — FastAPI + JWT resume-to-job matching service
+• Auto Web Scraper — scheduled scraper with SQLite and FastAPI dashboard

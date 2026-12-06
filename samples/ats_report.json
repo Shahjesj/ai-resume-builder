@@ -1,0 +1,67 @@
+{
+  "score": 93,
+  "verdict": "Excellent \u2014 ATS-ready",
+  "word_count": 219,
+  "skills": [
+    "ai",
+    "api",
+    "aws",
+    "css",
+    "django",
+    "docker",
+    "fastapi",
+    "flask",
+    "gemini",
+    "git",
+    "go",
+    "html",
+    "java",
+    "javascript",
+    "mysql",
+    "numpy",
+    "opencv",
+    "pandas",
+    "postgresql",
+    "python",
+    "r",
+    "rest api",
+    "sql",
+    "sqlite",
+    "tkinter"
+  ],
+  "breakdown": {
+    "contact_info": {
+      "score": 15,
+      "max": 15,
+      "detail": "email=yes, phone=yes, link=yes"
+    },
+    "sections": {
+      "score": 25,
+      "max": 25,
+      "detail": "present: summary, experience, education, skills, projects"
+    },
+    "keywords_skills": {
+      "score": 25,
+      "max": 25,
+      "detail": "25 recognised skills: ai, api, aws, css, django, docker, fastapi, flask, gemini, git"
+    },
+    "formatting": {
+      "score": 11,
+      "max": 15,
+      "detail": "11 bullet lines, 1 over-long lines"
+    },
+    "length": {
+      "score": 7,
+      "max": 10,
+      "detail": "219 words"
+    },
+    "achievements": {
+      "score": 10,
+      "max": 10,
+      "detail": "8 action verbs, 17 quantified results"
+    }
+  },
+  "fixes": [
+    "Your resume is short \u2014 add achievements and project detail."
+  ]
+}
